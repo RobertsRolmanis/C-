@@ -1,4 +1,3 @@
-// =====================================================
 //  KARATAVAS (Hangman) ar SFML biblioteku
 //  Kompilesana (MSYS2 UCRT64 logaa):
 //  g++ hangman.cpp -o hangman -std=c++17 -lsfml-graphics -lsfml-window -lsfml-system
